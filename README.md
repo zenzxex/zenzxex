@@ -26,3 +26,6 @@ Reach me out on these platforms:
 > - [Facebook](https://facebook.com/zenzxay.bruh)
 > - My Email: zenzxay@proton.me
 
+## Website
+> - Feel free to visit my website: https://zxaylex.is-a.dev
+
